@@ -1,0 +1,48 @@
+claude_reviewers:
+  - agent: reviewer-speed
+    scores: [speed]
+    web_search: false
+  - agent: reviewer-fit
+    scores: [fit]
+    web_search: false
+  - agent: reviewer-economics
+    scores: [unit_economics]
+    web_search: false
+  - agent: reviewer-market
+    scores: [market]
+    web_search: true
+  - agent: reviewer-novelty
+    scores: [novelty]
+    web_search: true
+  - agent: reviewer-moat
+    scores: [moat]
+    web_search: false
+
+web_search_settings:
+  enabled_in_batch: true
+  max_searches_per_plan: 2
+  max_fetches_per_plan: 1
+  timeout_seconds: 30
+
+copilot_reviewers:
+  - name: copilot-gpt5
+    model: gpt-5
+    invocation_template: "copilot --model {model} --no-interactive --prompt-file {prompt_file}"
+    timeout_seconds: 180
+    max_retries: 2
+    chunk_size: 10
+    scores: [speed, fit, unit_economics, market, novelty, moat]
+  - name: copilot-opus
+    model: claude-opus-4.5
+    invocation_template: "copilot --model {model} --no-interactive --prompt-file {prompt_file}"
+    timeout_seconds: 180
+    max_retries: 2
+    chunk_size: 10
+    scores: [speed, fit, unit_economics, market, novelty, moat]
+  - name: copilot-gemini
+    model: gemini-2.5-pro
+    invocation_template: "copilot --model {model} --no-interactive --prompt-file {prompt_file}"
+    timeout_seconds: 180
+    max_retries: 2
+    chunk_size: 10
+    scores: [speed, fit, unit_economics, market, novelty, moat]
