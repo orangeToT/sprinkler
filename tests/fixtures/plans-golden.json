@@ -1,0 +1,46 @@
+{
+  "run_id": "fixture-001",
+  "count": 2,
+  "plans": [
+    {
+      "id": "pl001",
+      "persona_id": "p001",
+      "resource_mode": "anchored",
+      "constraint_tag": "saas_async",
+      "title": "子育て SE 向け 朝15分 ToDo AI",
+      "summary": "40代IT会社員向けに、前日夜と当日朝に15分で使える家事/育児/仕事のToDo整理を行うAI Slack Bot。月額500円。",
+      "target_customer": "40代共働き IT 会社員(子育て中)",
+      "value_proposition": "15分で明日の全部が決まる",
+      "monetization": "月額500円サブスク + 買い切りテンプレ(500円)",
+      "initial_cost_jpy": 15000,
+      "operating_hours_weekly": 5,
+      "first_revenue_weeks": 3,
+      "key_risks": ["継続利用率", "Slack App審査"],
+      "moat_source": ["使用履歴データ", "テンプレライブラリ"],
+      "applied_nudges": [
+        "1日15分以下で完結する最小接点に絞る",
+        "サブスク以外のマネタイズを最低1つ含める"
+      ]
+    },
+    {
+      "id": "pl002",
+      "persona_id": "p002",
+      "resource_mode": "anchored",
+      "constraint_tag": "content_product",
+      "title": "シニア向け 音声 AI 学び直しラジオ",
+      "summary": "60代以上を対象に、関心テーマをLINEで送ると音声解説が届く学び直しサービス。買い切り980円/月。",
+      "target_customer": "60代以上、学びたいがPC苦手",
+      "value_proposition": "音声だから迷わない、朝5分の学び",
+      "monetization": "月額980円",
+      "initial_cost_jpy": 25000,
+      "operating_hours_weekly": 7,
+      "first_revenue_weeks": 5,
+      "key_risks": ["決済UX", "LINE公式API変更"],
+      "moat_source": ["音声テンプレ資産", "継続エンゲージデータ"],
+      "applied_nudges": [
+        "API単体提供(UIなし)",
+        "初期無料 + ある閾値から強制有料化"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "fixture-001",
+  "tolerance": 2,
+  "expected": [
+    {"plan_id": "pl001", "reviewer": "reviewer-speed", "score_range": [6, 9]},
+    {"plan_id": "pl001", "reviewer": "reviewer-fit", "score_range": [7, 10]},
+    {"plan_id": "pl001", "reviewer": "reviewer-economics", "score_range": [5, 8]},
+    {"plan_id": "pl001", "reviewer": "reviewer-market", "score_range": [4, 7]},
+    {"plan_id": "pl001", "reviewer": "reviewer-novelty", "score_range": [3, 6]},
+    {"plan_id": "pl001", "reviewer": "reviewer-moat", "score_range": [3, 6]},
+    {"plan_id": "pl002", "reviewer": "reviewer-speed", "score_range": [4, 7]},
+    {"plan_id": "pl002", "reviewer": "reviewer-fit", "score_range": [3, 7]},
+    {"plan_id": "pl002", "reviewer": "reviewer-economics", "score_range": [4, 7]},
+    {"plan_id": "pl002", "reviewer": "reviewer-market", "score_range": [4, 7]},
+    {"plan_id": "pl002", "reviewer": "reviewer-novelty", "score_range": [3, 6]},
+    {"plan_id": "pl002", "reviewer": "reviewer-moat", "score_range": [3, 6]}
+  ]
+}

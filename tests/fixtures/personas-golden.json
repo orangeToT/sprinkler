@@ -1,0 +1,36 @@
+{
+  "run_id": "fixture-001",
+  "generated_at": "2026-04-12T00:00:00+09:00",
+  "count": 2,
+  "personas": [
+    {
+      "id": "p001",
+      "attributes": {
+        "age_band": "40s",
+        "occupation": "salaryman",
+        "industry": "it",
+        "pain_type": "time_shortage",
+        "digital_literacy": "high"
+      },
+      "persona_text": "40代SE。共働き家庭で小学生の子育て中。副業を試したいが平日夜しか時間がなく、朝型の案件は避けたい。",
+      "applied_nudges": [
+        "1日15分以下で完結する最小接点に絞る",
+        "サブスク以外のマネタイズを最低1つ含める"
+      ]
+    },
+    {
+      "id": "p002",
+      "attributes": {
+        "age_band": "60s_plus",
+        "occupation": "retiree",
+        "pain_type": "loneliness",
+        "values_priority": "learning"
+      },
+      "persona_text": "60代後半、元教員。配偶者と死別し単身。学び直しに興味があるが、パソコン操作は苦手で身近に質問できる人がいない。",
+      "applied_nudges": [
+        "デジタルツールの使い方に強いクセを持たせる(過度に使う or ほぼ使えない)",
+        "情報源が偏っている(SNS/TV/書籍のどれか1つに強く依存)"
+      ]
+    }
+  ]
+}
