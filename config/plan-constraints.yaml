@@ -1,0 +1,25 @@
+constraints:
+  - id: b2c_self_serve
+    description: B2Cセルフサーブ型。ユーザーが自力で登録・利用完結。
+  - id: b2b2c
+    description: 他社サービスを介してエンドユーザーにリーチする型。
+  - id: api_service
+    description: 開発者向けAPI提供。
+  - id: content_product
+    description: コンテンツ販売(記事、動画、テンプレ、データセット等)。
+  - id: marketplace
+    description: 売り手と買い手を繋ぐマッチング型。
+  - id: saas_async
+    description: 非同期SaaS。リアルタイム応答不要。
+  - id: non_subscription
+    description: 買い切り・従量課金(サブスク以外)。
+  - id: physical_product
+    description: 物理プロダクト販売(POD等、在庫を持たない方式を優先)。
+  - id: data_service
+    description: データ収集・加工・配信。
+  - id: tooling_for_devs
+    description: 開発者向けツール・拡張機能・CLI。
+
+sampling:
+  max_per_persona: 3
+  no_duplicate_within_persona: true
