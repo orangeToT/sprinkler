@@ -1,0 +1,72 @@
+hard_gates:
+  - id: time_fit
+    description: 週20時間以内で運用可能(automation込み)
+  - id: legal_basic
+    description: 明白な違法行為ではない(グレーは許容)
+  - id: retreat_safety
+    description: 累積損失5万円に到達した時点で撤退しても致命傷ではない
+  - id: day_job_compat
+    description: 本業と両立可能(平日日中の同期対応が必須ではない)
+
+axes:
+  - id: speed
+    label: 速度
+    description: MVP投入から初収益までの期待週数
+    weight: 2.0
+    guidance: |
+      10 = 2週以内に初収益見込み
+      7  = 1ヶ月以内
+      5  = 3ヶ月以内
+      3  = 6ヶ月以内
+      1  = 6ヶ月超 or 不確定
+
+  - id: fit
+    label: あなた適合度
+    description: プログラミング/AIスキル活用 × 非同期完結度 × 時間適合
+    weight: 2.0
+    guidance: |
+      10 = 強みを中核に使い、非同期・セルフサーブで報連相ゼロ、週20h以内
+      5  = 強みの一部活用、たまに同期コミュニケーション発生
+      1  = スキル不一致 or 頻繁な対面/電話対応が必須
+
+  - id: unit_economics
+    label: 単位経済
+    description: 1顧客あたりの粗利率 × 期待LTV
+    weight: 1.5
+    guidance: |
+      10 = 粗利率90%+, LTV が数万円~
+      5  = 粗利率50%前後, LTV 数千円
+      1  = 粗利率20%未満 or 継続性なし
+
+  - id: market
+    label: 市場ポテンシャル
+    description: 理論上の顧客数 × 平均支払意欲
+    weight: 1.0
+    guidance: |
+      10 = 天井が月額数百万以上(潜在数万人以上)
+      5  = 天井が月額数十万(潜在数千人)
+      1  = 天井が月額数万円 or ニッチすぎ
+
+  - id: novelty
+    label: 新規度
+    description: 既存の類似サービス密度(少ないほど高)
+    weight: 1.0
+    guidance: |
+      10 = 同種サービス未発見 or 有意な切り口の違い
+      5  = 既存アイデアの組み合わせ・捻り
+      1  = 既存プロダクトの劣化コピー
+
+  - id: moat
+    label: 模倣耐性
+    description: 実装後の参入障壁
+    weight: 1.0
+    guidance: |
+      10 = 強力な Moat(独自データ、強いネットワーク効果)
+      5  = 先行者利益・ブランド程度
+      1  = AIで数日でコピー可能
+
+aggregation:
+  method: mean
+  variance_flag_threshold: 2.0
+  normalize_to: 10
+  disagreement_display: true
