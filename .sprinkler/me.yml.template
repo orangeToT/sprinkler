@@ -1,0 +1,30 @@
+# Copy this file to .sprinkler/me.yml and fill in your personal values.
+# .sprinkler/me.yml is gitignored.
+
+profile:
+  capital:
+    ceiling_jpy: 0           # max capital available
+    preferred_max_jpy: 0     # preferred cap
+    retreat_loss_jpy: 0      # cumulative loss triggering retreat
+  time:
+    weekly_hours_min: 0
+    weekly_hours_max: 0
+    availability: []          # e.g. [weeknight, weekend]
+  skills:
+    strong: []
+    weak: []
+  location:
+    base: ""
+    remote_ok: true
+    in_person_required: false
+  assets:
+    domain: false
+    small_server: false
+    recruitable_friends: optional
+  must:
+    - compat_with_day_job
+    - no_obvious_illegal
+  want:
+    - time_to_first_revenue_weeks_lt: 12
+    - async_only
+    - ai_or_programming_leveraged
