@@ -35,7 +35,11 @@ Arguments:
    - Use the Agent tool to spawn in parallel (one Agent call per reviewer, all in a single message)
    - Tee each sub-agent output to `outputs/<run-id>/logs/stage3-reviewer-<axis>.log`
 
-7. **Spawn Copilot reviewers in parallel** (Task 31 will add this; for P4, Copilot is skipped).
+7. **Spawn Copilot reviewers in parallel** (unless `--skip-copilot`):
+   - For each entry in `copilot_reviewers` (filtered by `--models`):
+     - Invoke the `copilot-broker` sub-agent with `run_id`, `model`, and a short `model_alias` derived from the name (strip `copilot-` prefix)
+     - All 3 brokers run in parallel (single message, multiple Agent calls)
+   - Each broker writes to `outputs/<run-id>/reviews/copilot-<alias>.jsonl`
 
 8. **Wait for all reviewers to finish.**
 
