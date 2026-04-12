@@ -1,0 +1,41 @@
+attributes:
+  age_band:
+    values: [teens, 20s, 30s, 40s, 50s, 60s_plus]
+    selection_prob: 0.8
+  occupation:
+    values: [salaryman, executive, freelancer, student, homemaker,
+             retiree, researcher, craftsperson, part_timer, unemployed]
+    selection_prob: 0.8
+  industry:
+    values: [it, manufacturing, medical, education, finance, retail,
+             agriculture, construction, entertainment, public, nonprofit,
+             logistics, hospitality, sports]
+    selection_prob: 0.7
+  region:
+    values: [tokyo_metro, kansai, chubu, kyushu, tohoku,
+             rural_japan, depopulated, overseas_en, overseas_non_en]
+    selection_prob: 0.6
+  income_band:
+    values: [low, middle, high, very_high]
+    selection_prob: 0.5
+  digital_literacy:
+    values: [low, middle, high]
+    selection_prob: 0.5
+  pain_type:
+    values: [time_shortage, loneliness, health, learning, career,
+             money, relationships, boredom, recognition, autonomy]
+    selection_prob: 0.8
+  values_priority:
+    values: [cost_efficiency, time_saving, learning, self_actualization,
+             security, pleasure, duty, status, curiosity]
+    selection_prob: 0.6
+  family_stage:
+    values: [single, dating, newlywed, with_small_kids,
+             with_teenagers, empty_nest, caregiving]
+    selection_prob: 0.4
+
+sampling:
+  attributes_per_persona:
+    min: 3
+    max: 6
+  no_duplicate_buckets_within_batch: true
